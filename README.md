@@ -5,17 +5,20 @@
 
 # Roger Christopher
 
-**Mission Control · AI Engineering, Software Systems, Hardware & Robotics**
-
-I build intelligent systems that connect software with the physical world.
+**AI engineering, software systems, and embedded development**
 
 [Portfolio](https://roger-christopher-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/roger-chris19634/) · [Email](mailto:rogerchris190306@gmail.com)
 
-## The Astronaut
+## About
 
-I study Computer Science and Business Systems at Rajalakshmi Institute of Technology in Chennai. I work across AI applications, full-stack software, and embedded systems. I’m drawn to projects where a sensor, a model, and an interface have to work together.
+I study Computer Science and Business Systems at Rajalakshmi Institute of Technology in Chennai. My work spans AI applications, full-stack software, and embedded prototypes.
 
-## Active Missions
+## Selected projects
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal-routing.png">
+  <img src="./assets/signal-routing.gif" alt="" width="960" height="124">
+</picture>
 
 ### Hardware & robotics
 
@@ -34,14 +37,14 @@ I study Computer Science and Business Systems at Rajalakshmi Institute of Techno
 - **[MedJev](https://github.com/Roger-Chris/medjev)** — Explored how reference labels can help evaluate findings from medical vision-language models. The public research proof of concept uses Python.
 - **[AI Project Submission Analyzer](https://github.com/Roger-Chris/Project-Interviewer)** — Built a browser sample for reviewing code submissions and preparing viva questions. The JavaScript demo uses client-side heuristics.
 
-## Mission Milestones
+## Recognition
 
 - **MSME Schemes Search · Tamil Nadu** — Honoured as lead and system architect at the launch by the Governor of Tamil Nadu at Lok Bhavan, Chennai. [Launch record](https://www.msmeschemes.org/launch.html)
 - **MSME Schemes Search · Maharashtra** — MSS later launched at Lok Bhavan, Mumbai. [Portfolio record](https://roger-christopher-portfolio.vercel.app/)
 - **Designathon 1.0 · First place** — My team designed an intellectual-property filing portal for institutions. [Concept demo](https://ipr-filing-portal-demo.vercel.app/)
 - **RIT Young Innovators Expo · First place** — Presented the nano weather satellite project. [Portfolio](https://roger-christopher-portfolio.vercel.app/)
 
-## Onboard Systems
+## Technical skills
 
 - **Programming and AI** · Python, JavaScript, TypeScript, Dart, C/C++, OpenCV, LLMs, RAG
 - **Web and mobile** · React, Next.js, Flutter, React Native
@@ -49,18 +52,20 @@ I study Computer Science and Business Systems at Rajalakshmi Institute of Techno
 - **Embedded and robotics** · ESP32, ESP8266, Raspberry Pi, Arduino, Jetson Orin Nano, Pixhawk, ArduPilot, LiDAR
 - **Development** · Linux, Git, GitHub
 
-## Mission Protocols
+## Engineering approach
 
-- **Explore** the problem and identify what needs to be tested.
-- **Engineer** the smallest system that can answer the question.
-- **Experiment** with prototypes and revise them against the results.
-- **Deploy** with the people who will use and maintain the system in mind.
+I use prototypes to test core assumptions early, then refine the design based on what I learn. I consider how people will use and maintain the system before deployment.
 
-## Deep Space Research
+## Research interests
 
 I’m exploring general-purpose AI agents, human–machine interaction, autonomous robotics, edge intelligence, distributed computing, and space technology.
 
-## Live Telemetry
+## GitHub activity
+
+<p><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/waveform.png">
+  <img src="./assets/waveform.gif" alt="" width="960" height="124">
+</picture></p>
 
 <!-- telemetry:start -->
 
@@ -74,14 +79,14 @@ _Refreshed weekly from public GitHub data. Commit search indexes default branche
 
 [Contribution graph and activity](https://github.com/Roger-Chris#js-contribution-activity) · [Pull requests to other repositories](https://github.com/search?q=is%3Apr+author%3ARoger-Chris+-user%3ARoger-Chris+is%3Apublic&type=pullrequests) · [Browse repositories](https://github.com/Roger-Chris?tab=repositories)
 
-## Flight Path
+## Education and experience
 
-1. Began studying **Computer Science and Business Systems** at Rajalakshmi Institute of Technology.
-2. Interned in **mobile development** at WDI Technologies.
-3. Worked on **IoT solutions** as an intern at LifeMesh.
-4. Led **system architecture** for MSME Schemes Search.
+- **Rajalakshmi Institute of Technology** · Computer Science and Business Systems
+- **WDI Technologies** · Mobile development intern
+- **LifeMesh** · IoT solutions intern
+- **MSME Schemes Search** · Lead and system architect
 
-## Establish Contact
+## Contact
 
 Open to engineering collaborations and research opportunities in AI, software, and embedded systems.
 
