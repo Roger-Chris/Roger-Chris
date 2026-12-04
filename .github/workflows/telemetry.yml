@@ -27,7 +27,7 @@ jobs:
           "$card_python" -B .github/scripts/update-telemetry.py
       - name: Publish changed counts
         run: |
-          git add -- README.md assets/activity-stats.png assets/activity-languages.png assets/activity-recent.png
+          git add -- README.md assets/activity-cards.png assets/activity-cards-mobile.png
           if git diff --cached --quiet; then
             exit 0
           fi

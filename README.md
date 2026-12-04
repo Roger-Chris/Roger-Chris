@@ -65,17 +65,10 @@ I study Computer Science and Business Systems at Rajalakshmi Institute of Techno
 
 <!-- telemetry:start -->
 
-### Stats
-
-<img src="./assets/activity-stats.png" width="744" height="146" alt="Public GitHub activity: 14 repositories; 750 indexed commits; 7 pull requests">
-
-### Languages
-
-<img src="./assets/activity-languages.png" width="744" height="222" alt="Repositories by primary language: TypeScript (6), HTML (3), JavaScript (2), Python (1)">
-
-### Last 60 days
-
-<img src="./assets/activity-recent.png" width="744" height="146" alt="Last 60 days: 388 Indexed commits; 7 Pull requests opened">
+<picture>
+  <source media="(max-width: 640px)" srcset="./assets/activity-cards-mobile.png" width="440" height="284">
+  <img src="./assets/activity-cards.png" width="744" height="146" alt="Stats: 14 repositories; 751 indexed commits; 7 pull requests. Languages by repository: TypeScript (6), HTML (3), JavaScript (2), Python (1). Last 60 days: 389 indexed commits; 7 pull requests opened.">
+</picture>
 
 _Refreshed weekly from public GitHub data. Commit search indexes public default branches. Language counts use each non-fork repository’s primary language._
 
