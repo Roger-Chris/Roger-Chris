@@ -7,6 +7,8 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from activity_cards import render_activity
+
 OWNER = "Roger-Chris"
 README = Path(__file__).resolve().parents[2] / "README.md"
 START = "<!-- telemetry:start -->"
@@ -25,10 +27,11 @@ def public_api(path, **params):
 
 
 def public_search_count(path, query):
-    result = public_api(f"search/{path}", q=query, per_page=1)
-    if result["incomplete_results"]:
-        raise RuntimeError(f"GitHub returned incomplete {path} search results")
-    return result["total_count"]
+    for page_size in (1, 2, 3):
+        result = public_api(f"search/{path}", q=query, per_page=page_size)
+        if not result["incomplete_results"]:
+            return result["total_count"]
+    raise RuntimeError(f"GitHub returned incomplete {path} search results")
 
 
 def telemetry():
@@ -45,24 +48,20 @@ def telemetry():
         repo["language"] for repo in repositories
         if repo["language"] and not repo["fork"] and repo["name"].lower() != OWNER.lower()
     )
-    leading_languages = " · ".join(
-        f"{language} ({count})"
-        for language, count in sorted(languages.items(), key=lambda item: (-item[1], item[0]))[:5]
-    ) or "No languages reported yet"
+    leading_languages = sorted(languages.items(), key=lambda item: (-item[1], item[0]))[:5]
     commits = public_search_count("commits", f"author:{OWNER} is:public")
     pull_requests = public_search_count("issues", f"author:{OWNER} is:pr is:public")
     first_day = (datetime.now(timezone.utc).date() - timedelta(days=59)).isoformat()
     recent_commits = public_search_count("commits", f"author:{OWNER} is:public author-date:>={first_day}")
     recent_pull_requests = public_search_count("issues", f"author:{OWNER} is:pr is:public created:>={first_day}")
+    cards = render_activity(
+        (("Repositories", len(repositories)), ("Indexed commits", commits), ("Pull requests", pull_requests)),
+        leading_languages,
+        (("Indexed commits", recent_commits), ("Pull requests opened", recent_pull_requests)),
+    )
     return (
-        "### Stats\n\n"
-        f"**{len(repositories)}** public repositories · **{commits:,}** indexed public commits "
-        f"· **{pull_requests:,}** public pull requests\n\n"
-        "### Languages\n\n"
-        f"{leading_languages}\n\n"
-        "### Last 60 days\n\n"
-        f"**{recent_commits:,}** indexed public commits · **{recent_pull_requests:,}** public pull requests opened\n\n"
-        "_Refreshed weekly from public GitHub data. Commit search indexes default branches. "
+        f"{cards}\n\n"
+        "_Refreshed weekly from public GitHub data. Commit search indexes public default branches. "
         "Language counts use each non-fork repository’s primary language._"
     )
 
