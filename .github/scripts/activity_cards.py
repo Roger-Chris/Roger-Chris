@@ -85,7 +85,7 @@ def render_activity(stats, languages, recent):
     )
     return (
         '<picture>\n'
-        f'  <source media="(max-width: 640px)" srcset="./assets/activity-cards-mobile.png" width="{mobile.width}" height="{mobile.height}">\n'
-        f'  <img src="./assets/activity-cards.png" width="{desktop.width}" height="{desktop.height}" alt="{alt}">\n'
+        f'  <source media="(max-width: 640px)" srcset="./assets/activity-cards-mobile.png">\n'
+        f'  <img src="./assets/activity-cards.png" alt="{alt}">\n'
         '</picture>'
     )
