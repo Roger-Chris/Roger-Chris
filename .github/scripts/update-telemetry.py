@@ -1,6 +1,8 @@
 """Refresh the profile README with public GitHub activity."""
 from collections import Counter
+from datetime import datetime, timedelta, timezone
 import json
+import os
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -13,11 +15,11 @@ END = "<!-- telemetry:end -->"
 
 def public_api(path, **params):
     query = urlencode(params)
-    request = Request(f"https://api.github.com/{path}?{query}", headers={
-        "Accept": "application/vnd.github+json",
-        "User-Agent": f"{OWNER}-profile-telemetry",
-    })
-    # Anonymous requests keep these counts independent of the caller's repository access.
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": f"{OWNER}-profile-telemetry"}
+    token = os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = Request(f"https://api.github.com/{path}?{query}", headers=headers)
     with urlopen(request, timeout=20) as result:
         return json.load(result)
 
@@ -34,7 +36,7 @@ def telemetry():
     page = 1
     while True:
         batch = public_api(f"users/{OWNER}/repos", type="owner", per_page=100, page=page)
-        repositories.extend(batch)
+        repositories.extend(repo for repo in batch if not repo["private"])
         if len(batch) < 100:
             break
         page += 1
@@ -49,10 +51,17 @@ def telemetry():
     ) or "No languages reported yet"
     commits = public_search_count("commits", f"author:{OWNER} is:public")
     pull_requests = public_search_count("issues", f"author:{OWNER} is:pr is:public")
+    first_day = (datetime.now(timezone.utc).date() - timedelta(days=59)).isoformat()
+    recent_commits = public_search_count("commits", f"author:{OWNER} is:public author-date:>={first_day}")
+    recent_pull_requests = public_search_count("issues", f"author:{OWNER} is:pr is:public created:>={first_day}")
     return (
+        "### Stats\n\n"
         f"**{len(repositories)}** public repositories · **{commits:,}** indexed public commits "
         f"· **{pull_requests:,}** public pull requests\n\n"
-        f"**Leading languages by repository** · {leading_languages}\n\n"
+        "### Languages\n\n"
+        f"{leading_languages}\n\n"
+        "### Last 60 days\n\n"
+        f"**{recent_commits:,}** indexed public commits · **{recent_pull_requests:,}** public pull requests opened\n\n"
         "_Refreshed weekly from public GitHub data. Commit search indexes default branches. "
         "Language counts use each non-fork repository’s primary language._"
     )

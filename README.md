@@ -1,19 +1,21 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/orbit.png">
-  <img src="./assets/orbit.gif" alt="An amber ringed planet against a charcoal star field, with a small satellite in orbit." width="960" height="300">
-</picture>
+<h1><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-hero.png">
+  <img src="./assets/profile-hero.gif" alt="Roger Christopher" width="960" height="360">
+</picture></h1>
 
-# Roger Christopher
+<p align="center"><strong>AI engineering, software systems, and embedded development</strong></p>
 
-**AI engineering, software systems, and embedded development**
-
-[Portfolio](https://roger-christopher-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/roger-chris19634/) · [Email](mailto:rogerchris190306@gmail.com)
+<p align="center">
+  <a href="https://roger-christopher-portfolio.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/roger-chris19634/">LinkedIn</a> ·
+  <a href="mailto:rogerchris190306@gmail.com">Email</a>
+</p>
 
 ## About
 
 I study Computer Science and Business Systems at Rajalakshmi Institute of Technology in Chennai. My work spans AI applications, full-stack software, and embedded prototypes.
 
-## Selected projects
+## Work
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal-routing.png">
@@ -37,14 +39,16 @@ I study Computer Science and Business Systems at Rajalakshmi Institute of Techno
 - **[MedJev](https://github.com/Roger-Chris/medjev)** — Explored how reference labels can help evaluate findings from medical vision-language models. The public research proof of concept uses Python.
 - **[AI Project Submission Analyzer](https://github.com/Roger-Chris/Project-Interviewer)** — Built a browser sample for reviewing code submissions and preparing viva questions. The JavaScript demo uses client-side heuristics.
 
-## Recognition
+<details>
+<summary><strong>More builds</strong></summary>
 
-- **MSME Schemes Search · Tamil Nadu** — Honoured as lead and system architect at the launch by the Governor of Tamil Nadu at Lok Bhavan, Chennai. [Launch record](https://www.msmeschemes.org/launch.html)
-- **MSME Schemes Search · Maharashtra** — MSS later launched at Lok Bhavan, Mumbai. [Portfolio record](https://roger-christopher-portfolio.vercel.app/)
-- **Designathon 1.0 · First place** — My team designed an intellectual-property filing portal for institutions. [Concept demo](https://ipr-filing-portal-demo.vercel.app/)
-- **RIT Young Innovators Expo · First place** — Presented the nano weather satellite project. [Portfolio](https://roger-christopher-portfolio.vercel.app/)
+- **[RIT Certificate Generator](https://github.com/Roger-Chris/Certificate_Generator)** — Generates batches of PDF certificates from spreadsheet data.
+- **[TwinForge](https://github.com/Roger-Chris/Twin_Forge)** — Explores digital twins, simulation, and predictive maintenance for industrial equipment.
+- **[Lusion Sample](https://github.com/Roger-Chris/Lusion-Sample)** — A web portfolio demo.
 
-## Technical skills
+</details>
+
+## Tools
 
 - **Programming and AI** · Python, JavaScript, TypeScript, Dart, C/C++, OpenCV, LLMs, RAG
 - **Web and mobile** · React, Next.js, Flutter, React Native
@@ -52,15 +56,7 @@ I study Computer Science and Business Systems at Rajalakshmi Institute of Techno
 - **Embedded and robotics** · ESP32, ESP8266, Raspberry Pi, Arduino, Jetson Orin Nano, Pixhawk, ArduPilot, LiDAR
 - **Development** · Linux, Git, GitHub
 
-## Engineering approach
-
-I use prototypes to test core assumptions early, then refine the design based on what I learn. I consider how people will use and maintain the system before deployment.
-
-## Research interests
-
-I’m exploring general-purpose AI agents, human–machine interaction, autonomous robotics, edge intelligence, distributed computing, and space technology.
-
-## GitHub activity
+## Activity
 
 <p><picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/waveform.png">
@@ -69,15 +65,38 @@ I’m exploring general-purpose AI agents, human–machine interaction, autonomo
 
 <!-- telemetry:start -->
 
-**14** public repositories · **748** indexed public commits · **7** public pull requests
+### Stats
 
-**Leading languages by repository** · TypeScript (6) · HTML (3) · JavaScript (2) · Python (1)
+**14** public repositories · **749** indexed public commits · **7** public pull requests
+
+### Languages
+
+TypeScript (6) · HTML (3) · JavaScript (2) · Python (1)
+
+### Last 60 days
+
+**387** indexed public commits · **7** public pull requests opened
 
 _Refreshed weekly from public GitHub data. Commit search indexes default branches. Language counts use each non-fork repository’s primary language._
 
 <!-- telemetry:end -->
 
 [Contribution graph and activity](https://github.com/Roger-Chris#js-contribution-activity) · [Pull requests to other repositories](https://github.com/search?q=is%3Apr+author%3ARoger-Chris+-user%3ARoger-Chris+is%3Apublic&type=pullrequests) · [Browse repositories](https://github.com/Roger-Chris?tab=repositories)
+
+## Recognition
+
+- **MSME Schemes Search · Tamil Nadu** — Honoured as lead and system architect at the launch by the Governor of Tamil Nadu at Lok Bhavan, Chennai. [Launch record](https://www.msmeschemes.org/launch.html)
+- **MSME Schemes Search · Maharashtra** — MSS later launched at Lok Bhavan, Mumbai. [Portfolio record](https://roger-christopher-portfolio.vercel.app/)
+- **Designathon 1.0 · First place** — My team designed an intellectual-property filing portal for institutions. [Concept demo](https://ipr-filing-portal-demo.vercel.app/)
+- **RIT Young Innovators Expo · First place** — Presented the nano weather satellite project. [Portfolio](https://roger-christopher-portfolio.vercel.app/)
+
+## Engineering approach
+
+I use prototypes to test core assumptions early, then refine the design based on what I learn. I consider how people will use and maintain the system before deployment.
+
+## Research interests
+
+I’m exploring general-purpose AI agents, human–machine interaction, autonomous robotics, edge intelligence, distributed computing, and space technology.
 
 ## Education and experience
 
