@@ -60,28 +60,23 @@ def render_activity(stats, languages, recent):
     chart_height = max(116, 50 + 24 * len(languages))
     short_recent = (recent[0], ("Pull requests", recent[1][1]))
 
-    desktop = Image.new("RGBA", (744, max(135, chart_height)))
-    draw = ImageDraw.Draw(desktop)
-    metrics(draw, (0, 0, 227, desktop.height), "Stats", stats)
-    language_chart(draw, (227 + gap, 0, 507, desktop.height), languages)
-    metrics(draw, (507 + gap, 0, 744, desktop.height), "Last 60 days", short_recent)
-    desktop.save(ASSETS / "activity-cards.png", optimize=True)
-
     top_height = 128
     chart_top = top_height + gap
-    mobile = Image.new("RGBA", (440, chart_top + chart_height))
-    draw = ImageDraw.Draw(mobile)
-    metrics(draw, (0, 0, 215, top_height), "Stats", stats)
-    metrics(draw, (215 + gap, 0, 440, top_height), "Last 60 days", short_recent)
-    language_chart(draw, (0, chart_top, 440, mobile.height), languages)
-    mobile.save(ASSETS / "activity-cards-mobile.png", optimize=True)
+    for width, filename in ((744, "activity-cards.png"), (440, "activity-cards-mobile.png")):
+        column = (width - gap) // 2
+        image = Image.new("RGBA", (width, chart_top + chart_height))
+        draw = ImageDraw.Draw(image)
+        metrics(draw, (0, 0, column, top_height), "Stats", stats)
+        metrics(draw, (column + gap, 0, width, top_height), "Last 60 days", short_recent)
+        language_chart(draw, (0, chart_top, width, image.height), languages)
+        image.save(ASSETS / filename, optimize=True)
 
     all_time = "; ".join(f"{count:,} {label.lower()}" for label, count in stats)
     recent_counts = "; ".join(f"{count:,} {label.lower()}" for label, count in recent)
     language_counts = ", ".join(f"{language} ({count})" for language, count in languages)
     alt = escape(
-        f"Stats: {all_time}. Languages by repository: {language_counts or 'none reported'}. "
-        f"Last 60 days: {recent_counts}.", quote=True,
+        f"Stats: {all_time}. Last 60 days: {recent_counts}. "
+        f"Languages by repository: {language_counts or 'none reported'}.", quote=True,
     )
     return (
         '<picture>\n'

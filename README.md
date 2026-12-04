@@ -18,8 +18,8 @@ I study Computer Science and Business Systems at Rajalakshmi Institute of Techno
 ## Work
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/signal-routing.png">
-  <img src="./assets/signal-routing.gif" alt="" width="960" height="124">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/work-assembly.png">
+  <img src="./assets/work-assembly.gif" alt="">
 </picture>
 
 ### Hardware & robotics
@@ -67,7 +67,7 @@ I study Computer Science and Business Systems at Rajalakshmi Institute of Techno
 
 <picture>
   <source media="(max-width: 640px)" srcset="./assets/activity-cards-mobile.png">
-  <img src="./assets/activity-cards.png" alt="Stats: 14 repositories; 751 indexed commits; 7 pull requests. Languages by repository: TypeScript (6), HTML (3), JavaScript (2), Python (1). Last 60 days: 389 indexed commits; 7 pull requests opened.">
+  <img src="./assets/activity-cards.png" alt="Stats: 14 repositories; 753 indexed commits; 7 pull requests. Last 60 days: 391 indexed commits; 7 pull requests opened. Languages by repository: TypeScript (6), HTML (3), JavaScript (2), Python (1).">
 </picture>
 
 _Refreshed weekly from public GitHub data. Commit search indexes public default branches. Language counts use each non-fork repository’s primary language._
